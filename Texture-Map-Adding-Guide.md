@@ -50,6 +50,8 @@ ie "_su0": "_su0"
 
 ![image](https://github.com/MapStudioProject/Track-Studio/assets/13475262/0d9d6abe-5c87-4c66-afe0-739ec6b37a88)
 
+Like the texture list, ensure each item has a comma at the end.
+
 Finally replace the json
 
 ![image](https://github.com/MapStudioProject/Track-Studio/assets/13475262/a4877278-7f25-47e4-83bb-fa0d434e24f8)
