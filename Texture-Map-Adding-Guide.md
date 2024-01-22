@@ -35,7 +35,8 @@ Next we need to add a sampler which stores the texture info. This is shown like 
         "DepthCompareEnabled": false
       },
       "Name": "_su0"
-    }```
+    }
+```
 
 Copy this and paste it as the last sampler in the list.
 
